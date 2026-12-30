@@ -1,0 +1,11 @@
+{
+  "name": "xpozio-browser",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "playwright-core": "1.65.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
